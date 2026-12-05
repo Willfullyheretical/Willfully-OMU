@@ -6,6 +6,7 @@
     - id: PlushiePickelSillyOmuStaffish
     - id: PlushieSoozieOmuCrew
     - id: PlushieRebeccaOmuCrew
+    - id: PlushieSeptOctOmuCrew
     - id: PlushieGnashOmuCrew
     - id: PlushieKandyOmuCrew
     - id: PlushiePanaceaOmuCrew
@@ -17,7 +18,6 @@
     - id: PlushieRogerCagelOmuCrew
     - id: PlushieTevikOmuCrew
     - id: PlushiePoemOfExpressionOmuCrew
-    - id: PlushieRyneOmuCrew
     - id: PlushieNuiOmuCrew
     - id: PlushieRhyssOmuCrew
     - id: PlushieSniffsOmuCrew

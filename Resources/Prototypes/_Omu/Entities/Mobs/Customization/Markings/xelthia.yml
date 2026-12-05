@@ -17,7 +17,7 @@
   - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
     state: tail_longstandard
 
-# Ears
+# Snout
 - type: marking
   id: XelthiaEarsBigFloppy
   bodyPart: Snout
@@ -27,7 +27,43 @@
   - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
     state: ears_bigfloppy
 
-# Face    
+- type: marking
+  id: XelthiaBlindfold
+  bodyPart: Snout
+  markingCategory: Snout
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: snout_blindfold
+
+- type: marking
+  id: XelthiaNormaled
+  bodyPart: Snout
+  markingCategory: Snout
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: snout_normaled
+
+- type: marking
+  id: XelthiaScarLeft
+  bodyPart: Snout
+  markingCategory: Snout
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: snout_scar_left
+
+- type: marking
+  id: XelthiaScarRight
+  bodyPart: Snout
+  markingCategory: Snout
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: snout_scar_right
+
+# Face
 - type: marking
   id: XelthiaFangs
   bodyPart: Face
@@ -51,7 +87,23 @@
   - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
     state: face_freckles
 
+- type: marking
+  id: XelthiaOctoMantle
+  bodyPart: Face
+  markingCategory: Face
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: face_octo_mantle
 
+- type: marking
+  id: XelthiaThirdeyeTattoo
+  bodyPart: Face
+  markingCategory: Face
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: face_thirdeye_tattoo
 
 # Hair
 - type: marking
@@ -61,7 +113,7 @@
   speciesRestriction: [Xelthia]
   sprites:
   - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
-    state: hair_ominous    
+    state: hair_ominous
 
 - type: marking
   id: XelthiaHairPonytailSide
@@ -70,7 +122,7 @@
   speciesRestriction: [Xelthia]
   sprites:
   - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
-    state: hair_sidepony    
+    state: hair_sidepony
 
 - type: marking
   id: XelthiaHairPonytailAsym
@@ -81,7 +133,44 @@
   - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
     state: hair_asympony
 
-# Hands - Right hand       
+- type: marking
+  id: XelthiaHairBedhead
+  bodyPart: Hair
+  markingCategory: Hair
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: hair_bedhead
+
+# Chest
+- type: marking
+  id: XelthiaFalseLoyalty
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: chest_false_loyalty
+
+- type: marking
+  id: XelthiaGills
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: chest_gills
+
+- type: marking
+  id: XelthiaStarburstTattoo
+  bodyPart: Chest
+  markingCategory: Chest
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: chest_starburst_tattoo
+
+# Hands - Right hand
 - type: marking
   id: XelthiaRHandPalm
   bodyPart: RHand
@@ -100,4 +189,40 @@
   sprites:
   - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
     state: hand_left_palm
-    
+
+# Overlay
+- type: marking
+  id: XelthiaChestShading
+  bodyPart: Chest
+  markingCategory: Overlay
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: overlay_chest_shading
+
+- type: marking
+  id: XelthiaArmShading
+  bodyPart: Chest
+  markingCategory: Overlay
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: overlay_arm_shading
+
+- type: marking
+  id: XelthiaHandShading
+  bodyPart: LHand
+  markingCategory: Overlay
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: overlay_hand_shading
+
+- type: marking
+  id: XelthiaLegShading
+  bodyPart: Chest
+  markingCategory: Overlay
+  speciesRestriction: [Xelthia]
+  sprites:
+  - sprite: _Omu/Mobs/Customization/Xelthia/xelthia_parts.rsi
+    state: overlay_leg_shading
